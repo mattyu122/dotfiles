@@ -1,0 +1,27 @@
+# Claude Code — exclude runtime/private data
+.claude/history.jsonl
+.claude/stats-cache.json
+.claude/mcp-needs-auth-cache.json
+.claude/projects/
+.claude/todos/
+.claude/debug/
+.claude/file-history/
+.claude/shell-snapshots/
+.claude/session-env/
+.claude/cache/
+.claude/backups/
+.claude/statsig/
+.claude/telemetry/
+.claude/plans/
+.claude/ide/
+.claude/local/
+
+# Plugin cache (large, re-downloaded on install)
+.claude/plugins/cache/
+.claude/plugins/repos/
+.claude/plugins/blocklist.json*
+.claude/plugins/install-counts-cache.json
+.claude/plugins/config.json
+
+# macOS
+.DS_Store

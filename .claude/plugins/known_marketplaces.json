@@ -1,0 +1,26 @@
+{
+  "claude-code-plugins": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-code"
+    },
+    "installLocation": "/Users/mattyu/.claude/plugins/marketplaces/claude-code-plugins",
+    "lastUpdated": "2026-03-14T15:17:04.567Z"
+  },
+  "chrome-devtools-plugins": {
+    "source": {
+      "source": "github",
+      "repo": "ChromeDevTools/chrome-devtools-mcp"
+    },
+    "installLocation": "/Users/mattyu/.claude/plugins/marketplaces/chrome-devtools-plugins",
+    "lastUpdated": "2026-02-10T21:23:43.625Z"
+  },
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "/Users/mattyu/.claude/plugins/marketplaces/claude-plugins-official",
+    "lastUpdated": "2026-03-14T15:16:41.187Z"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "version": 2,
+  "plugins": {
+    "pr-review-toolkit@claude-code-plugins": [
+      {
+        "scope": "user",
+        "installPath": "/Users/mattyu/.claude/plugins/cache/claude-code-plugins/pr-review-toolkit/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-01-02T17:00:41.548Z",
+        "lastUpdated": "2026-01-02T17:00:41.548Z",
+        "gitCommitSha": "d213a74fc8e3b6efded52729196e0c2d4c3abb3e"
+      }
+    ],
+    "hookify@claude-code-plugins": [
+      {
+        "scope": "user",
+        "installPath": "/Users/mattyu/.claude/plugins/cache/claude-code-plugins/hookify/0.1.0",
+        "version": "0.1.0",
+        "installedAt": "2026-01-02T17:00:41.548Z",
+        "lastUpdated": "2026-01-02T17:00:41.548Z",
+        "gitCommitSha": "d213a74fc8e3b6efded52729196e0c2d4c3abb3e"
+      }
+    ],
+    "security-guidance@claude-code-plugins": [
+      {
+        "scope": "user",
+        "installPath": "/Users/mattyu/.claude/plugins/cache/claude-code-plugins/security-guidance/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-01-02T17:00:41.548Z",
+        "lastUpdated": "2026-01-02T17:00:41.548Z",
+        "gitCommitSha": "d213a74fc8e3b6efded52729196e0c2d4c3abb3e"
+      }
+    ],
+    "explanatory-output-style@claude-code-plugins": [
+      {
+        "scope": "user",
+        "installPath": "/Users/mattyu/.claude/plugins/cache/claude-code-plugins/explanatory-output-style/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-01-02T17:00:41.548Z",
+        "lastUpdated": "2026-01-02T17:00:41.548Z",
+        "gitCommitSha": "d213a74fc8e3b6efded52729196e0c2d4c3abb3e"
+      }
+    ],
+    "frontend-design@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/mattyu/.claude/plugins/cache/claude-plugins-official/frontend-design/d5c15b861cd2",
+        "version": "d5c15b861cd2",
+        "installedAt": "2026-02-10T21:24:29.895Z",
+        "lastUpdated": "2026-03-14T15:04:07.262Z",
+        "gitCommitSha": "2cd88e7947b7382e045666abee790c7f55f669f3"
+      }
+    ],
+    "feature-dev@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/mattyu/.claude/plugins/cache/claude-plugins-official/feature-dev/d5c15b861cd2",
+        "version": "d5c15b861cd2",
+        "installedAt": "2026-02-10T21:24:46.601Z",
+        "lastUpdated": "2026-03-14T15:04:07.263Z",
+        "gitCommitSha": "2cd88e7947b7382e045666abee790c7f55f669f3"
+      }
+    ],
+    "superpowers@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/mattyu/.claude/plugins/cache/claude-plugins-official/superpowers/5.0.2",
+        "version": "5.0.2",
+        "installedAt": "2026-02-10T21:25:02.542Z",
+        "lastUpdated": "2026-03-13T00:02:50.620Z",
+        "gitCommitSha": "a98c5dfc9de0df5318f4980d91d24780a566ee60"
+      }
+    ],
+    "claude-md-management@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/mattyu/.claude/plugins/cache/claude-plugins-official/claude-md-management/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-02-10T21:25:24.370Z",
+        "lastUpdated": "2026-02-10T21:25:24.370Z",
+        "gitCommitSha": "2cd88e7947b7382e045666abee790c7f55f669f3"
+      }
+    ],
+    "everything-claude-code@everything-claude-code": [
+      {
+        "scope": "user",
+        "installPath": "/Users/mattyu/.claude/plugins/cache/everything-claude-code/everything-claude-code/1.8.0",
+        "version": "1.8.0",
+        "installedAt": "2026-03-14T15:19:57.000Z",
+        "lastUpdated": "2026-03-14T15:19:57.000Z",
+        "gitCommitSha": "manual-install"
+      }
+    ]
+  }
+}
